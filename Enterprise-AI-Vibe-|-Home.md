@@ -48,7 +48,7 @@ To ensure security and scalability, all agents rely on a set of **Common Platfor
 
 
 ***
-```
+````
 # Max's Prompt
 You asked to create an introductory page for AI Infrastructure within your GitHub organization.
 Specifically, you defined a technical vision with the following requirements:
@@ -57,4 +57,4 @@ Integrated AI Agents: Using agents for "tool-agent orchestration."
 Common MCP Gateway: A central hub to facilitate endpoints, whether they are modern MCP (Model Context Protocol) servers or traditional REST APIs.
 Service-Oriented Architecture (SOA): A structure that shares common "service-workers" across the platform.
 Common Services (Workers): Explicitly mentioned including AuthN (Authentication), DAO (Data Access Objects), and other common platform-based tool-services.
-```
+````
